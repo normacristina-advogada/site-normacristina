@@ -1,0 +1,31 @@
+name: Publicar artigos agendados
+on:
+  schedule:
+    - cron: "15 14 * * *"   # 11h15 em Brasilia
+    - cron: "15 22 * * *"   # 19h15 em Brasilia
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Publicar os artigos da vez
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch origin agendados
+          git worktree add /tmp/agendados origin/agendados
+          python3 /tmp/agendados/publicar.py /tmp/agendados .
+          git add -A artigos areas index.html
+          if git diff --cached --quiet; then echo "nada a publicar"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicar artigo agendado"
+          git push origin main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
