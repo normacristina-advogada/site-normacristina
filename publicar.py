@@ -48,7 +48,7 @@ for a in novos:
         p = site / "areas" / a["area"] / "index.html"
         t = p.read_text()
         item = f'<li><a href="../../artigos/{a["slug"]}/index.html">{html.escape(a["titulo"], quote=False)}</a></li>'
-        t, k = re.subn(r'(<ul class="topicos">(?:(?!</ul>).)*<a href="\.\./\.\./artigos/(?:(?!</ul>).)*)(</ul>)', lambda m: m.group(1) + item + m.group(2), t, count=1, flags=re.S)
+        t, k = re.subn(r'<ul class="topicos">\s*(?=(?:(?!</ul>).)*<a href="\.\./\.\./artigos/)', lambda m: m.group(0) + item, t, count=1, flags=re.S)
         assert k == 1, p
         p.write_text(t)
 print("publicados:", ", ".join(a["slug"] for a in novos))
