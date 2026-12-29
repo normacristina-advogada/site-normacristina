@@ -1,0 +1,226 @@
+[
+ {
+  "quando": "2027-01-08T19:00:00-03:00",
+  "slug": "tarifas-bancarias",
+  "titulo": "Tarifa de conta: você pode estar pagando sem precisar",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-09T11:00:00-03:00",
+  "slug": "congregacao-filial-e-cnpj",
+  "titulo": "Sua igreja abriu uma congregação em outro bairro?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-10T11:00:00-03:00",
+  "slug": "iptu-no-aluguel",
+  "titulo": "IPTU no aluguel: quem paga, o inquilino ou o proprietário?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-01-11T19:00:00-03:00",
+  "slug": "portabilidade-de-credito",
+  "titulo": "Achou juros menores em outro banco? Conheça a portabilidade de crédito",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-12T19:00:00-03:00",
+  "slug": "golpe-do-falso-advogado",
+  "titulo": "Golpe do falso advogado: desconfie antes de pagar",
+  "pilar": "Alerta rápido",
+  "cor": "#C9962B",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-13T19:00:00-03:00",
+  "slug": "prestacao-de-contas-na-igreja",
+  "titulo": "Sua igreja presta contas aos membros?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-14T19:00:00-03:00",
+  "slug": "margem-do-consignado-do-inss",
+  "titulo": "Quanto do seu benefício pode ir para o consignado?",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-15T19:00:00-03:00",
+  "slug": "inventario-em-cartorio",
+  "titulo": "Inventário pode ser feito em cartório?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-01-17T11:00:00-03:00",
+  "slug": "juros-do-cartao-rotativo",
+  "titulo": "Os juros do rotativo do cartão têm limite?",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-18T19:00:00-03:00",
+  "slug": "imovel-da-igreja-em-nome-do-pastor",
+  "titulo": "O imóvel da igreja está em nome do pastor?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-19T19:00:00-03:00",
+  "slug": "usucapiao-em-cartorio",
+  "titulo": "Mora há anos no imóvel, mas não tem escritura?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-01-20T19:00:00-03:00",
+  "slug": "debito-automatico-nao-autorizado",
+  "titulo": "Apareceu um débito automático que você não autorizou?",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-21T19:00:00-03:00",
+  "slug": "funcionarios-e-voluntarios-na-igreja",
+  "titulo": "Quem trabalha na igreja é funcionário ou voluntário?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-22T19:00:00-03:00",
+  "slug": "boleto-falso-de-ipva-e-iptu",
+  "titulo": "Boleto falso de IPVA e IPTU: como se proteger",
+  "pilar": "Alerta rápido",
+  "cor": "#C9962B",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-23T11:00:00-03:00",
+  "slug": "fiador",
+  "titulo": "Pensando em ser fiador? Entenda o que você assume",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-01-24T11:00:00-03:00",
+  "slug": "juridiques-traduzido",
+  "titulo": "Juridiquês traduzido: 5 palavras de contratos e processos",
+  "pilar": "Quem é a Dra. Norma",
+  "cor": "#6B1E2E",
+  "area": null
+ },
+ {
+  "quando": "2027-01-25T19:00:00-03:00",
+  "slug": "titulo-de-capitalizacao",
+  "titulo": "Título de capitalização é investimento?",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-26T19:00:00-03:00",
+  "slug": "estatuto-da-igreja",
+  "titulo": "O estatuto da sua igreja tem o que o cartório exige?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-27T19:00:00-03:00",
+  "slug": "desistencia-de-imovel-na-planta",
+  "titulo": "Comprou imóvel na planta e precisa desistir?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-01-28T19:00:00-03:00",
+  "slug": "juros-do-cheque-especial",
+  "titulo": "Os juros do cheque especial têm teto",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-29T19:00:00-03:00",
+  "slug": "golpe-da-taxa-antecipada",
+  "titulo": "Pediram um depósito para liberar seu empréstimo? Cuidado",
+  "pilar": "Alerta rápido",
+  "cor": "#C9962B",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-01-30T11:00:00-03:00",
+  "slug": "alvara-e-bombeiros",
+  "titulo": "Sua igreja tem alvará e vistoria dos bombeiros?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-01-31T11:00:00-03:00",
+  "slug": "testamento",
+  "titulo": "Testamento é só para quem é rico?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-02-01T19:00:00-03:00",
+  "slug": "cobranca-abusiva",
+  "titulo": "Ligações de cobrança o dia todo? Conheça seus direitos",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-02-02T19:00:00-03:00",
+  "slug": "dinheiro-da-igreja-na-conta-certa",
+  "titulo": "Ofertas da igreja na conta pessoal de alguém?",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ },
+ {
+  "quando": "2027-02-03T19:00:00-03:00",
+  "slug": "divida-de-condominio",
+  "titulo": "Dívida de condomínio pode levar à perda do único imóvel?",
+  "pilar": "Imóvel e contratos",
+  "cor": "#B5583A",
+  "area": "direito-imobiliario-e-civil"
+ },
+ {
+  "quando": "2027-02-04T19:00:00-03:00",
+  "slug": "tarifas-no-financiamento-de-veiculo",
+  "titulo": "Financiou um carro? Confira as tarifas do contrato",
+  "pilar": "Seus direitos com o banco",
+  "cor": "#1F3A5F",
+  "area": "direito-bancario"
+ },
+ {
+  "quando": "2027-02-06T11:00:00-03:00",
+  "slug": "calendario-anual-da-igreja",
+  "titulo": "O ano da igreja em dia: o que acompanhar",
+  "pilar": "Igreja em dia",
+  "cor": "#2F5D50",
+  "area": "igrejas-e-organizacoes-religiosas"
+ }
+]
