@@ -23,6 +23,14 @@ def data(slug):
     return re.search(r'<time datetime="([\d-]+)"', (site / "artigos" / slug / "index.html").read_text()).group(1)
 
 indice, inicio = site / "artigos/index.html", site / "index.html"
+# reativa, nos artigos ja publicados, os links "Veja tambem" que aguardavam os artigos de hoje
+for a in novos:
+    link = f'<a href="../{a["slug"]}/index.html">{html.escape(a["titulo"], quote=False)}</a> · '
+    for p in site.glob("artigos/*/index.html"):
+        t = p.read_text()
+        if f'<!--agendado:{a["slug"]}-->' in t:
+            p.write_text(t.replace(f'<!--agendado:{a["slug"]}-->', link))
+
 cartoes = {m.group(1): m.group(0) for m in PAT.finditer(indice.read_text())}
 cartoes.update({a["slug"]: capa(a) for a in novos})
 ordem = sorted(cartoes, key=data, reverse=True)
