@@ -48,7 +48,7 @@
   "area": "direito-bancario"
  },
  {
-  "quando": "2027-01-09T11:00:00-03:00",
+  "quando": "2027-01-09T19:00:00-03:00",
   "slug": "congregacao-filial-e-cnpj",
   "titulo": "Sua igreja abriu uma congregação em outro bairro?",
   "pilar": "Igreja em dia",
@@ -56,7 +56,7 @@
   "area": "igrejas-e-organizacoes-religiosas"
  },
  {
-  "quando": "2027-01-10T11:00:00-03:00",
+  "quando": "2027-01-10T19:00:00-03:00",
   "slug": "iptu-no-aluguel",
   "titulo": "IPTU no aluguel: quem paga, o inquilino ou o proprietário?",
   "pilar": "Imóvel e contratos",
@@ -104,7 +104,7 @@
   "area": "direito-imobiliario-e-civil"
  },
  {
-  "quando": "2027-01-17T11:00:00-03:00",
+  "quando": "2027-01-17T19:00:00-03:00",
   "slug": "juros-do-cartao-rotativo",
   "titulo": "Os juros do rotativo do cartão têm limite?",
   "pilar": "Seus direitos com o banco",
@@ -152,7 +152,7 @@
   "area": "direito-bancario"
  },
  {
-  "quando": "2027-01-23T11:00:00-03:00",
+  "quando": "2027-01-23T19:00:00-03:00",
   "slug": "fiador",
   "titulo": "Pensando em ser fiador? Entenda o que você assume",
   "pilar": "Imóvel e contratos",
@@ -160,7 +160,7 @@
   "area": "direito-imobiliario-e-civil"
  },
  {
-  "quando": "2027-01-24T11:00:00-03:00",
+  "quando": "2027-01-24T19:00:00-03:00",
   "slug": "juridiques-traduzido",
   "titulo": "Juridiquês traduzido: 5 palavras de contratos e processos",
   "pilar": "Quem é a Dra. Norma",
@@ -208,7 +208,7 @@
   "area": "direito-bancario"
  },
  {
-  "quando": "2027-01-30T11:00:00-03:00",
+  "quando": "2027-01-30T19:00:00-03:00",
   "slug": "alvara-e-bombeiros",
   "titulo": "Sua igreja tem alvará e vistoria dos bombeiros?",
   "pilar": "Igreja em dia",
@@ -216,7 +216,7 @@
   "area": "igrejas-e-organizacoes-religiosas"
  },
  {
-  "quando": "2027-01-31T11:00:00-03:00",
+  "quando": "2027-01-31T19:00:00-03:00",
   "slug": "testamento",
   "titulo": "Testamento é só para quem é rico?",
   "pilar": "Imóvel e contratos",
@@ -256,7 +256,7 @@
   "area": "direito-bancario"
  },
  {
-  "quando": "2027-02-06T11:00:00-03:00",
+  "quando": "2027-02-06T19:00:00-03:00",
   "slug": "calendario-anual-da-igreja",
   "titulo": "O ano da igreja em dia: o que acompanhar",
   "pilar": "Igreja em dia",
